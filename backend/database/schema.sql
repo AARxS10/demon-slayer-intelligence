@@ -1,12 +1,12 @@
 
 PRAGMA foreign_keys = ON;
 
-CREATE TABLE universes (
+CREATE TABLE IF NOT EXISTS universes (
     id   INTEGER PRIMARY KEY,
     name TEXT NOT NULL UNIQUE
 );
 
-CREATE TABLE characters (
+CREATE TABLE IF NOT EXISTS characters (
     id                  INTEGER PRIMARY KEY,
     universe_id         INTEGER NOT NULL REFERENCES universes(id),
     name                TEXT NOT NULL,
@@ -16,7 +16,7 @@ CREATE TABLE characters (
     UNIQUE (universe_id, name)
 );
 
-CREATE TABLE character_facts (
+CREATE TABLE IF NOT EXISTS character_facts (
     id           INTEGER PRIMARY KEY,
     character_id INTEGER NOT NULL REFERENCES characters(id),
     kind         TEXT NOT NULL
@@ -25,7 +25,7 @@ CREATE TABLE character_facts (
     revealed_ep  INTEGER NOT NULL
 );
 
-CREATE TABLE relationships (
+CREATE TABLE IF NOT EXISTS relationships (
     id           INTEGER PRIMARY KEY,
     source_id    INTEGER NOT NULL REFERENCES characters(id),
     target_id    INTEGER NOT NULL REFERENCES characters(id),
