@@ -22,7 +22,8 @@ CREATE TABLE IF NOT EXISTS character_facts (
     kind         TEXT NOT NULL
         CHECK (kind IN ('description','ability','event','affiliation')),
     text         TEXT NOT NULL,
-    revealed_ep  INTEGER NOT NULL
+    revealed_ep  INTEGER NOT NULL,
+    UNIQUE (character_id, kind, text, revealed_ep)
 );
 
 CREATE TABLE IF NOT EXISTS relationships (
@@ -30,5 +31,6 @@ CREATE TABLE IF NOT EXISTS relationships (
     source_id    INTEGER NOT NULL REFERENCES characters(id),
     target_id    INTEGER NOT NULL REFERENCES characters(id),
     type         TEXT NOT NULL,
-    revealed_ep  INTEGER NOT NULL
+    revealed_ep  INTEGER NOT NULL,
+    UNIQUE (source_id, target_id, type, revealed_ep)
 );

@@ -1,0 +1,248 @@
+
+
+{
+  "universe": "Demon Slayer",
+  "characters": [
+    {
+      "name": "Tanjiro Kamado",
+      "category": "demon_slayer",
+      "first_appearance_ep": 1,
+      "facts": [
+        {"kind": "description", "text": "A kind-hearted boy whose family is attacked by demons.", "revealed_ep": 1},
+        {"kind": "ability", "text": "Has an exceptionally strong sense of smell.", "revealed_ep": 1}
+      ],
+      "relationships": [
+        {"target": "Nezuko Kamado", "type": "older_brother", "revealed_ep": 1}
+      ]
+    },
+    {
+      "name": "Nezuko Kamado",
+      "category": "demon_slayer",
+      "first_appearance_ep": 1,
+      "facts": [
+        {"kind": "description", "text": "Tanjiro's younger sister who is transformed into a demon.", "revealed_ep": 1},
+        {"kind": "ability", "text": "Can fight to protect humans despite being a demon.", "revealed_ep": 1}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "younger_sister", "revealed_ep": 1}
+      ]
+    },
+    {
+      "name": "Zenitsu Agatsuma",
+      "category": "demon_slayer",
+      "first_appearance_ep": 4,
+      "facts": [
+        {"kind": "description", "text": "A fellow Demon Slayer who is often frightened and anxious.", "revealed_ep": 4},
+        {"kind": "ability", "text": "Uses Thunder Breathing sword techniques.", "revealed_ep": 12}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "friend", "revealed_ep": 11}
+      ]
+    },
+    {
+      "name": "Inosuke Hashibira",
+      "category": "demon_slayer",
+      "first_appearance_ep": 11,
+      "facts": [
+        {"kind": "description", "text": "An aggressive Demon Slayer who wears a boar mask.", "revealed_ep": 11},
+        {"kind": "ability", "text": "Uses Beast Breathing sword techniques.", "revealed_ep": 14}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "friend", "revealed_ep": 14}
+      ]
+    },
+    {
+      "name": "Giyu Tomioka",
+      "category": "hashira",
+      "first_appearance_ep": 1,
+      "facts": [
+        {"kind": "description", "text": "A reserved swordsman who holds the position of Water Hashira.", "revealed_ep": 1},
+        {"kind": "ability", "text": "Uses Water Breathing techniques.", "revealed_ep": 1}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "mentor", "revealed_ep": 1}
+      ]
+    },
+    {
+      "name": "Sakonji Urokodaki",
+      "category": "supporting",
+      "first_appearance_ep": 2,
+      "facts": [
+        {"kind": "description", "text": "A former Water Hashira who lives on Mount Sagiri.", "revealed_ep": 2},
+        {"kind": "affiliation", "text": "Trains aspiring Demon Slayers.", "revealed_ep": 2}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "teacher", "revealed_ep": 2}
+      ]
+    },
+    {
+      "name": "Kanao Tsuyuri",
+      "category": "demon_slayer",
+      "first_appearance_ep": 4,
+      "facts": [
+        {"kind": "description", "text": "A young Demon Slayer who is associated with the Butterfly Mansion.", "revealed_ep": 4},
+        {"kind": "ability", "text": "Uses Flower Breathing techniques.", "revealed_ep": 25}
+      ],
+      "relationships": [
+        {"target": "Shinobu Kocho", "type": "tsuguko", "revealed_ep": 25}
+      ]
+    },
+    {
+      "name": "Genya Shinazugawa",
+      "category": "demon_slayer",
+      "first_appearance_ep": 4,
+      "facts": [
+        {"kind": "description", "text": "A rough-tempered swordsman who participates in Final Selection.", "revealed_ep": 4},
+        {"kind": "ability", "text": "Can gain unusual abilities by consuming demon flesh.", "revealed_ep": 38}
+      ],
+      "relationships": [
+        {"target": "Sanemi Shinazugawa", "type": "younger_brother", "revealed_ep": 38}
+      ]
+    },
+    {
+      "name": "Shinobu Kocho",
+      "category": "hashira",
+      "first_appearance_ep": 15,
+      "facts": [
+        {"kind": "description", "text": "The Insect Hashira who works at the Butterfly Mansion.", "revealed_ep": 15},
+        {"kind": "ability", "text": "Uses poison and specialised sword techniques against demons.", "revealed_ep": 20}
+      ],
+      "relationships": [
+        {"target": "Kanao Tsuyuri", "type": "mentor", "revealed_ep": 25}
+      ]
+    },
+    {
+      "name": "Kyojuro Rengoku",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Flame Hashira known for his enthusiastic personality.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Flame Breathing sword techniques.", "revealed_ep": 27}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "fellow_swordsman", "revealed_ep": 27}
+      ]
+    },
+    {
+      "name": "Tengen Uzui",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Sound Hashira who values flamboyant presentation.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Sound Breathing techniques in combat.", "revealed_ep": 31}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "ally", "revealed_ep": 31}
+      ]
+    },
+    {
+      "name": "Mitsuri Kanroji",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Love Hashira who is cheerful and friendly.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Love Breathing techniques.", "revealed_ep": 22}
+      ],
+      "relationships": [
+        {"target": "Obanai Iguro", "type": "close_friend", "revealed_ep": 22}
+      ]
+    },
+    {
+      "name": "Muichiro Tokito",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Mist Hashira who often appears distracted.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Mist Breathing techniques.", "revealed_ep": 22}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "ally", "revealed_ep": 22}
+      ]
+    },
+    {
+      "name": "Obanai Iguro",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Serpent Hashira who is often accompanied by a snake.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Serpent Breathing techniques.", "revealed_ep": 22}
+      ],
+      "relationships": [
+        {"target": "Mitsuri Kanroji", "type": "close_friend", "revealed_ep": 22}
+      ]
+    },
+    {
+      "name": "Sanemi Shinazugawa",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Wind Hashira who has a hostile attitude towards demons.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Wind Breathing techniques.", "revealed_ep": 22}
+      ],
+      "relationships": [
+        {"target": "Genya Shinazugawa", "type": "older_brother", "revealed_ep": 38}
+      ]
+    },
+    {
+      "name": "Gyomei Himejima",
+      "category": "hashira",
+      "first_appearance_ep": 22,
+      "facts": [
+        {"kind": "description", "text": "The Stone Hashira, known for his enormous physical strength.", "revealed_ep": 22},
+        {"kind": "ability", "text": "Uses Stone Breathing techniques and a chained weapon.", "revealed_ep": 22}
+      ],
+      "relationships": [
+        {"target": "Tanjiro Kamado", "type": "fellow_demon_slayer", "revealed_ep": 22}
+      ]
+    },
+    {
+      "name": "Muzan Kibutsuji",
+      "category": "demon",
+      "first_appearance_ep": 7,
+      "facts": [
+        {"kind": "description", "text": "The powerful demon responsible for creating many other demons.", "revealed_ep": 7},
+        {"kind": "ability", "text": "Can transform humans into demons using his blood.", "revealed_ep": 7}
+      ],
+      "relationships": [
+        {"target": "Nezuko Kamado", "type": "creator", "revealed_ep": 7}
+      ]
+    },
+    {
+      "name": "Rui",
+      "category": "demon",
+      "first_appearance_ep": 15,
+      "facts": [
+        {"kind": "description", "text": "A powerful demon associated with the Spider Family on Mount Natagumo.", "revealed_ep": 15},
+        {"kind": "ability", "text": "Uses extremely sharp threads in combat.", "revealed_ep": 15}
+      ],
+      "relationships": [
+        {"target": "Muzan Kibutsuji", "type": "subordinate", "revealed_ep": 15}
+      ]
+    },
+    {
+      "name": "Tamayo",
+      "category": "supporting",
+      "first_appearance_ep": 8,
+      "facts": [
+        {"kind": "description", "text": "A demon doctor who opposes Muzan.", "revealed_ep": 8},
+        {"kind": "ability", "text": "Uses medical knowledge and Blood Demon Arts.", "revealed_ep": 8}
+      ],
+      "relationships": [
+        {"target": "Yushiro", "type": "creator", "revealed_ep": 8}
+      ]
+    },
+    {
+      "name": "Yushiro",
+      "category": "supporting",
+      "first_appearance_ep": 8,
+      "facts": [
+        {"kind": "description", "text": "A demon who is deeply devoted to Tamayo.", "revealed_ep": 8},
+        {"kind": "ability", "text": "Uses a Blood Demon Art that helps conceal people and objects.", "revealed_ep": 8}
+      ],
+      "relationships": [
+        {"target": "Tamayo", "type": "assistant", "revealed_ep": 8}
+      ]
+    }
+  ]
+}
+
